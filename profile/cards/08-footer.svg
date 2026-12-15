@@ -1,11 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
 <style>
 text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e6edf3} .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace} .muted{fill:#8b949e}
 .acc{fill:#22d3ee} .acc2{fill:#ff8a3d}
-.fade{opacity:0;animation:fade .6s ease forwards}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-
+.fade{opacity:0;animation:fade .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sweep{animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{0%,60%{transform:translateX(-300px)}100%{transform:translateX(1300px)}}
+.wave{animation:wave 6s linear infinite}.wave2{animation:wave 9s linear infinite reverse}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-100px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade,.type,.pop{opacity:1!important;transform:none!important;clip-path:none!important}.draw{stroke-dashoffset:0!important}}
 </style>
-<rect x="1" y="1" width="998" height="88" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="500" y="52" text-anchor="middle" class="mono" font-size="16"><tspan class="acc">SELECT</tspan> thanks <tspan class="acc">FROM</tspan> visitors <tspan class="acc">WHERE</tspan> you = <tspan class="acc2">'awesome'</tspan>;</text>
+<defs>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient>
+<clipPath id="frame"><rect x="1" y="1" width="998" height="118" rx="14"/></clipPath>
+</defs>
+<rect x="1" y="1" width="998" height="118" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#frame)">
+<path class="wave" d="M0 60 Q25 30 50 60 Q75 90 100 60 Q125 30 150 60 Q175 90 200 60 Q225 30 250 60 Q275 90 300 60 Q325 30 350 60 Q375 90 400 60 Q425 30 450 60 Q475 90 500 60 Q525 30 550 60 Q575 90 600 60 Q625 30 650 60 Q675 90 700 60 Q725 30 750 60 Q775 90 800 60 Q825 30 850 60 Q875 90 900 60 Q925 30 950 60 Q975 90 1000 60 Q1025 30 1050 60 Q1075 90 1100 60 Q1125 30 1150 60 Q1175 90 1200 60 Q1225 30 1250 60 Q1275 90 1300 60 Q1325 30 1350 60 Q1375 90 1400 60 Q1425 30 1450 60 Q1475 90 1500 60 Q1525 30 1550 60 Q1575 90 1600 60 Q1625 30 1650 60 Q1675 90 1700 60 Q1725 30 1750 60 Q1775 90 1800 60 Q1825 30 1850 60 Q1875 90 1900 60 Q1925 30 1950 60 Q1975 90 2000 60 Q2025 30 2050 60 Q2075 90 2100 60" fill="none" stroke="#22d3ee" stroke-width="2" opacity=".35"/><path class="wave2" d="M0 60 Q25 30 50 60 Q75 90 100 60 Q125 30 150 60 Q175 90 200 60 Q225 30 250 60 Q275 90 300 60 Q325 30 350 60 Q375 90 400 60 Q425 30 450 60 Q475 90 500 60 Q525 30 550 60 Q575 90 600 60 Q625 30 650 60 Q675 90 700 60 Q725 30 750 60 Q775 90 800 60 Q825 30 850 60 Q875 90 900 60 Q925 30 950 60 Q975 90 1000 60 Q1025 30 1050 60 Q1075 90 1100 60 Q1125 30 1150 60 Q1175 90 1200 60 Q1225 30 1250 60 Q1275 90 1300 60 Q1325 30 1350 60 Q1375 90 1400 60 Q1425 30 1450 60 Q1475 90 1500 60 Q1525 30 1550 60 Q1575 90 1600 60 Q1625 30 1650 60 Q1675 90 1700 60 Q1725 30 1750 60 Q1775 90 1800 60 Q1825 30 1850 60 Q1875 90 1900 60 Q1925 30 1950 60 Q1975 90 2000 60 Q2025 30 2050 60 Q2075 90 2100 60" fill="none" stroke="#ff8a3d" stroke-width="2" opacity=".25"/><rect x="300" y="38" width="400" height="44" rx="22" fill="#0d1117" stroke="#30363d"/><text x="500" y="66" text-anchor="middle" font-size="15">Thanks for visiting · <tspan class="acc">let's talk data</tspan></text>
+<rect class="sweep" x="0" y="0" width="240" height="120" fill="url(#shine)" transform="skewX(-20)"/>
+</g>
+<rect x="1" y="1" width="998" height="3" rx="1.5" fill="url(#edge)" opacity=".9"/>
 </svg>
