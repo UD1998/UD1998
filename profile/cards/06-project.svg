@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#e6edf3} .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace} .muted{fill:#8b949e}
+.acc{fill:#22d3ee} .acc2{fill:#ff8a3d}
+.fade{opacity:0;animation:fade .6s ease forwards}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+</style>
+<rect x="1" y="1" width="998" height="198" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="40" class="mono acc2" font-size="13" letter-spacing="2">// KEY PROJECT</text><line x1="30" y1="50" x2="90" y2="50" stroke="#22d3ee" stroke-width="2"/><text x="30" y="92" font-size="20" font-weight="700" class="fade">🏠 Property Database Management System</text><text x="30" y="118" class="mono acc2 fade" font-size="14" style="animation-delay:.2s">ASP.NET MVC · SQL</text><text x="30" y="150" font-size="14" class="muted fade" style="animation-delay:0.4s">▹ Web app to manage real-estate property transactions online</text><text x="30" y="174" font-size="14" class="muted fade" style="animation-delay:0.6s">▹ Database design, user interface and transaction management</text><text x="560" y="40" class="mono acc2" font-size="13" letter-spacing="2">// CERTIFICATIONS</text><line x1="560" y1="50" x2="620" y2="50" stroke="#22d3ee" stroke-width="2"/><text x="560" y="92" font-size="14" class="fade" style="animation-delay:0.3s">🏅 ADCA — Advanced Diploma in Computer Applications</text><text x="560" y="122" font-size="14" class="fade" style="animation-delay:0.5s">🏅 CCC — Course on Computer Concepts</text>
+</svg>
